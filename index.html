@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Variáveis e tipos primitivos</title>
+</head>
+
+<body>
+
+    <h1>Variáveis, constantes e tipos primitivos</h1>
+
+    <p>
+        As variáveis guardam valores que podem ser alterados.
+        As constantes guardam valores que não podem ser substituídos.
+    </p>
+
+    <!-- Local onde os resultados serão apresentados -->
+    <p id="resultado">
+        Carrega no botão para mostrar os exemplos.
+    </p>
+
+    <button onclick="
+
+        // Variáveis usadas para controlar o ciclo e guardar o texto
+        let contador = 0;
+        let texto = '';
+
+        // Percorre todos os valores da lista
+        while (contador < valores.length) {
+
+            let tipo;
+
+            // Verifica se o valor é null
+            if (valores[contador] === null) {
+                tipo = 'null';
+            } else {
+                tipo = typeof valores[contador];
+            }
+
+            // Adiciona o nome, o valor e o tipo ao resultado
+            texto = texto +
+                nomes[contador] +
+                ': ' +
+                valores[contador] +
+                ' — Tipo: ' +
+                tipo +
+                '<br>';
+
+            contador = contador + 1;
+        }
+
+        // Mostra o resultado na página
+        document.getElementById('resultado').innerHTML = texto;
+
+    ">Mostrar exemplos</button>
+
+    <hr>
+
+    <p>
+        Exemplos de tipos primitivos:
+        String, Number, Boolean, Undefined e Null.
+    </p>
+
+    <script>
+
+        // Exemplos de variáveis e constantes
+        let nome = "Maria";
+        let idade = 17;
+        let nota;
+
+        const estudante = true;
+        const resposta = null;
+
+        // Listas com os nomes e os respetivos valores
+        const nomes = [
+            "nome",
+            "idade",
+            "estudante",
+            "nota",
+            "resposta"
+        ];
+
+        const valores = [
+            nome,
+            idade,
+            estudante,
+            nota,
+            resposta
+        ];
+
+    </script>
+
+</body>
+
+</html>
